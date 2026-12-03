@@ -207,6 +207,10 @@ footer { border-top: 1px solid var(--rule) !important; margin-top: 4rem; }
 #about .icon-link { border-color: rgba(35, 34, 32, 0.28) !important; opacity: 1; }
 #about .icon-link:hover, #about .icon-link:focus-visible { border-color: rgba(35, 34, 32, 0.6) !important; }
 
+/* Phones: Safari's text-wrap: pretty pulls words down early across the whole paragraph, leaving
+   About lines well short of the right edge on a narrow column; wrap normally instead */
+@media (max-width: 680px) { #about .bio-col-text p { text-wrap: wrap !important; } }
+
 /* Recruiter Inbox: the animation scales to the iframe's whole-pixel height, which can leave up to
    a pixel of the slate panel showing under it; a white frame backs that sliver */
 .project:nth-child(2) .project-frame, .project:nth-child(2) .project-frame iframe { background: #fff; }
